@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    
+    <title>Blog</title>
+</head>
+<body>
+    
+    <header class="header" id="arriba">
+        
+        <div>
+            <h1 class="titulo">Blog</h1>
+            
+        </div>
+        
+    </header>
+    <main>
+        
+        <section class="main">
+            <button class="agregar" onclick="mostrar_formulario()"><img class="flotantes" src="img/plus-lg.svg" alt="Subir"></button>
+            <a class="subir" href="#arriba"><img class="flotantes" src="img/arrow-up.svg" alt="Subir"></a>
+            <div id="plantilla-card">
+                <div class="card c-a" >
+                    <h2 class="nombre">Elvin Cruz</h2>
+                    <p class="descripcion">Desarrolador Web</p>
+                    <img class="imagen" src="img/DesarrolloWeb.jpg">
+                    <p class="contenido">Soy desarrollador web con experiencia 
+                        de 5 años en el desarrollo de aplicaciones web interactivas,
+                        para contactarme llame al 829-944-5908.</p>
+                </div>
+            </div>
+        </section>
+        
+
+        <section class="formulario">
+            <button class="volver" onclick="mostrar_inicio()"><img class="flotantes" src="img/caret-left-fill.svg" alt="Subir"></button>
+            <div class="card">
+                <h2 class="titulo t-p">Agregar Publicación</h2>
+                <form class="form" id="form">
+                    <div class="">
+                        <label class="campos" for="nombre">Nombre:</label><br>
+                        <input class="input" type="text" id="nombre" name="nombre" required><br><br>
+                    </div>
+                    <div>
+                        <label class="campos" for="descripcion">Descripción:</label><br>
+                        <input class="input" type="text" id="descripcion" name="descripcion" required><br><br>
+                    </div>
+                    <div>
+                        <label class="campos" for="contenido">Contenido:</label><br>
+                        <textarea class="input-texttarea" id="contenido" name="contenido" rows="4" cols="50" required></textarea><br><br>
+                    </div>
+                    <div>
+                        <label class="campos" for="imagen">Imagen:</label><br>
+                        <input class="input i-img" type="file" id="imagen" name="imagen" accept="image/*" required><br><br>
+                    </div>
+                    <input class="boton" type="submit" value="Agregar">
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>Copyright © 2024 Elvin Cruz. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
